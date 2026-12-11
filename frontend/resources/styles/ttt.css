@@ -1,0 +1,27 @@
+.cell {
+    height: 50px;
+    width: 50px;
+    background-color: azure;
+    color: black;
+    font-weight: 200;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3,50px);
+    gap: 10px;
+}
+
+.container {
+    display: flex;
+    
+    height: 100%;
+    justify-content: center;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: turquoise;
+}
